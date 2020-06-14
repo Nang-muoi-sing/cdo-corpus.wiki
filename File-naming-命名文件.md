@@ -14,7 +14,7 @@
 
 如：`郭铃. 福州地铁一号线福州话报站合集.mp4`
 
-其他信息記錄於對應字幕文件。
+其他信息記錄於[對應字幕文件](https://github.com/MindongLab/cdo-corpus/wiki/Subtitling-編寫字幕#script-info)。
 
 ### 字幕文件
 
