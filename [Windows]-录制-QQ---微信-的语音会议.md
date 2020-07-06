@@ -67,24 +67,23 @@
     1. 在 Audacity 的菜单栏上有个小麦克风的形状，点开下拉框，选 VoiceMeeter Output
        ![](images/audacity-setting.png)
 
-6. 开始通话和录音
+1. 开始通话和录音
    
-  你可以开始你的语音通话了，在开始之前要记得在 Audacity 里点**开始**录音按钮。 
+   你可以开始你的语音通话了，在开始之前要记得在 Audacity 里点**开始**录音按钮。 
 
-  ![](images/audacity-start-recording.png)
+   ![](images/audacity-start-recording.png)
   
-  通话的过程中，要时不时检查一下Audacity里面，随着你和对方说话，有没有正确的波形出现。如果像上面这样一条直线，说明什么声音都没录到。
+   通话的过程中，要时不时检查一下Audacity里面，随着你和对方说话，有没有正确的波形出现。如果像上面这样一条直线，说明什么声音都没录到。
 
-7. 保存录音
+1. 保存录音
 
-  1. 通话结束，点击 Audacity 的**停止**录音按钮。
-  1. 然后，到菜单 文件->导出音频 
-     ![](images/audacity-export-1.png) 
-  
-  1.文件类型要选择 WAV (Microsoft) signed 16-bit PCM 或者 flac 才能是无损的。如果是我们要用来剪辑的音频，一定要用无损格式。当然如果只是不重要的聊天，MP3格式也可以。
-    ![](images/audacity-export-2.png) 
+   1. 通话结束，点击 Audacity 的**停止**录音按钮。
+   1. 然后，到菜单 文件->导出音频 
+      ![](images/audacity-export-1.png) 
+   1. 文件类型要选择 WAV (Microsoft) signed 16-bit PCM 或者 flac 才能是无损的。如果是我们要用来剪辑的音频，一定要用无损格式。当然如果只是不重要的聊天，MP3格式也可以。
+      ![](images/audacity-export-2.png) 
 
-  > 注意：WAV格式可能很大（一个小时的录音，几百兆-1G），请准备好移动硬盘。更推荐使用flac格式。
+   > 注意：WAV格式可能很大（一个小时的录音，几百兆-1G），请准备好移动硬盘。更推荐使用flac格式。
 
 ## 备注
 
