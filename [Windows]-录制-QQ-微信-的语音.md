@@ -17,10 +17,13 @@
 1. 安装 VoiceMeeter
 
    1. 到官方网站下载 VoiceMeeter。
+
       https://download.vb-audio.com/Download_CABLE/VoicemeeterSetup.exe
+
    1. 运行下载的到的VoicemeeterSetup.exe。注意一定要右键“以管理员身份运行”。
    1. 打开安装界面后，点击右下角的 "INSTALL"
    1. 安装完成后，重启电脑。
+
 1. 安装 Audacity
 
    不赘述。
@@ -36,17 +39,24 @@
 
    1. 首先在开始菜单找到 VoiceMeeter 并打开。
    1. 出现如下界面，按图设置。 
+      ![VoiceMeeter 配置](images/voicemeeter-settings.png)
    1. 最小化 VoiceMeeter（注意千万不能关闭）
 
 1. 配置 QQ
+
+   > 其他软件设置类似
 
    回顾一下原理图，我们需要让 QQ 的:
     * 音频输出 输出到 VoiceMeeter 的 Virtual Input
     * 音频输入 接受 来自麦克风的声音
     * 打开 QQ 的设置->音视频设置。
    如图设置：
+
+   ![QQ 设置](images/qq-settings.png)
+
    上面设成你的麦克风名字，下面设成 VoiceMeeter Input
 
+  
 1. 配置 Audacity
 
     回顾一下原理图，我们需要让 Audacity 接受 VoiceMeeter 的 Virtual Output（也就是混合了你的声音和对方的声音的音频）:
