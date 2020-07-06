@@ -14,7 +14,7 @@ Telegram的語音消息可以直接另存。
 
 ### 利用虛擬聲卡錄音
 
-在某些環境下，上述轉換工具可能無法正常工作。可以採取另一種思路，使用虛擬聲卡軟件（如Windows的Voicemeeter，Mac的Soundflower）將電腦輸出（播放）轉爲输入，再打開錄音軟件，設定輸入來源爲虛擬聲卡，點擊開始鍵錄音，復在軟件中將需要的語音消息順次播放，最後剪輯之。
+在某些環境下，上述轉換工具可能無法正常工作。可以採取另一種思路，使用虛擬聲卡軟件（如 [Windows 的 Voicemeeter](https://github.com/MindongLab/cdo-corpus/wiki/%5BWindows%5D-%E5%BD%95%E5%88%B6-QQ---%E5%BE%AE%E4%BF%A1-%E7%9A%84%E8%AF%AD%E9%9F%B3%E4%BC%9A%E8%AE%AE)，macOS 的 Soundflower）將電腦輸出（播放）轉爲输入，再打開錄音軟件，設定輸入來源爲虛擬聲卡，點擊開始鍵錄音，復在軟件中將需要的語音消息順次播放，最後剪輯之。
 
 一些軟件可以後臺運行，自動觸發錄音，如「[樓月語音聊天錄音軟件](https://www.louyue.com/)」（收費）。
 
