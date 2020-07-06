@@ -1,6 +1,6 @@
 ## Disclaimer 免責聲明
 
-本教程的編寫者不爲教程中所提及軟件背書，穩定性與隱私安全等方面建議讀者有所斟酌｜寫這芘教程其儂伓爲教程裡勢有講遘其軟件做保證，軟件使去會儥出問題、隱私會儥乞儂偷去等等，故是想清楚介做比較好｜We does not endorse softwares mentioned in the guide, please consider the stability, privacy security, etc.
+本教程的編寫者不爲教程中所提及軟件背書，穩定性與隱私安全等方面建議讀者有所斟酌｜寫這芘教程其儂伓爲教程裡勢有講遘其軟件做保證，軟件使去會儥出問題、隱私會儥乞儂偷去等等，故是想清楚再做比較好｜We does not endorse softwares mentioned in the guide, please consider the stability, privacy security, etc.
 
 
 教程中的外部鏈接可能因各種原因失效，甚至被引導至非預期的網頁，敬請讀者多加留意｜教程裡勢其外部鏈接可能因爲各種原因無辦法邀遘正確其網頁，故可能邀遘別其無干過其網頁，着注意｜The external links in the guide may be invalid for some reasons, or even be directed to unexpected webpages, please pay more attention.
