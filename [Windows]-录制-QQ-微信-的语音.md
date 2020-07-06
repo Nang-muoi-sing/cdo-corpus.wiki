@@ -3,6 +3,7 @@
 此教程仅适用于Windows。仅在Windows 10测试过。
 大致的原理如图： 
 
+![原理图](images/diagram.jpg)
 
 要将你的声音和对方的声音混合起来，然后送入一个录音软件 (Audacity)，我们需要 VoiceMeeter 来辅助。
 
