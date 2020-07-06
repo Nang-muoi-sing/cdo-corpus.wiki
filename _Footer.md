@@ -1,4 +1,4 @@
-## 免責聲明
+## 免責聲明｜Disclaimer
 
 本教程的編寫者不爲教程中所提及軟件背書，穩定性與隱私安全等方面建議讀者有所斟酌｜寫這芘教程其儂伓爲教程裡勢有講遘其軟件做保證，軟件使去會儥出問題、隱私會儥乞儂偷去等等，故是想清楚介做比較好｜The author of this guide does not endorse the softwares mentioned in the guide, please consider the stability, privacy security, etc.
 
