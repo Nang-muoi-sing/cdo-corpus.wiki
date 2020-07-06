@@ -1,1 +1,1 @@
-# 閩東語語料庫指南｜ `cdo-corpus` wiki
+#  `cdo-corpus` wiki 閩東語語料庫指南
