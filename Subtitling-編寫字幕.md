@@ -28,4 +28,12 @@
 
 ### 文本
 
-文本暫時**不需**[分詞](https://github.com/MindongLab/cdo-corpus/wiki/Corpus-format-語料格式#分詞)。以語句及停頓爲單位留空。
+文本暫時**不需**[分詞](https://github.com/MindongLab/cdo-corpus/wiki/Corpus-format-語料格式#分詞)。以語句及停頓爲單位留空。一般不使用標點符號。若同一幀字幕出現了二人及以上的對話，則在每人發言前加`-`，如：
+
+> 15
+> 
+> 00:00:24,001 --> 00:00:25,499
+> 
+> **-**會使儥
+> 
+> **-**會使
