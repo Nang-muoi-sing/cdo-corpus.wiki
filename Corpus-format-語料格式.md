@@ -125,11 +125,11 @@
 
 ### 對譯層
 
-- `mandr. trans. by word`：詞彙華語對譯。
+- `cmn trans. by word`：詞彙華語對譯。
 
-- `mandr. trans. by char.`：音節華語對譯。
+- `cmn trans. by char.`：音節華語對譯。
 
-- `mandr. trans. by sentence`：語句華語對譯。
+- `cmn trans. by sentence`：語句華語對譯。
 
 ### 語言層
 
