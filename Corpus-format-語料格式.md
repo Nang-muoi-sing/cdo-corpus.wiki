@@ -134,3 +134,5 @@
 ### 語言層
 
 - `language`：語言。填寫對應內容的[ISO 639-6代碼](https://zh.wikiversity.org/wiki/ISO_639-6%E4%B8%AD%E6%96%87%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91%E6%AE%8B%E5%AD%98%E6%94%B6%E9%9B%86)。
+
+本分層標註版本爲v0.2。
