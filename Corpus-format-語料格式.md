@@ -1,3 +1,5 @@
+# 線性標註
+
 先看本庫一段語料。
 
 > 絲瓜<Ŋ=cmn> 吓(啊)[a53]. 絲瓜<Ŋ=cmn> 汝(你)[ny33] 是偍(是不是)[sie21-nei55] 告(叫)[goo213], 閩侯[ming21-au242] 伊(他)[i55] 是偍(是不是)[sei21-nei55] 告(叫)[goo213] 𢯽[ceo213]? 吓(啊)[a213]. 福州[huk21-ziu55], 我[nguai33] 福州[huk21-ziu55] 這邊[zi21-mieng55] 告(叫)[goo213] 𢯽[coo213]. 吓(啊)[a213]. 食(喫)[sieh5] 其(的)[li53] 嘻(那個)[ia33] 絲瓜<Ŋ=cmn> 吓(啊)[a53].
@@ -78,3 +80,57 @@
 1. 語料附帶錄音，標`speak`；若非，
 1. 語料意圖對所聽到的口頭表達進行忠實的文字紀錄的，標`speak`；若非，
 1. 標`write`。
+
+# 分層標註
+
+本庫使用[ELAN](https://archive.mpi.nl/tla/elan)對音頻分層標註。前文的標註，都集中於一層；而接落來介紹的標註，則是以一條有聲語料的選定時間段爲基本單位，分出多個不同屬性的標註層次。
+
+以下是該軟件的影片教程：
+- ELAN tutorials@[YouTube](https://www.youtube.com/watch?v=QC-r8B2WZsc&list=PLQJhL9BD4W1Rm3Hby44zuVMtgT4lXY7wy), [bilibili](https://www.bilibili.com/video/BV1qJ411n7ps)（英語）
+- ELAN標註操作錄像@[bilibili](https://www.bilibili.com/video/BV1oE411E7Lf)（漢語普通話）
+
+## 新建標註文件
+
+創建標註，需要將待標註錄音、待標註影片（如果有）、分層模板加入工作區。
+
+![創建ELAN標註](https://raw.githubusercontent.com/Guanchishan/PictureBed/master/image/elan%20create%20annotation.png)
+
+模板在`\sentences`目錄下。
+
+進入軟件主界面後，先保存此新建文件。文件名同待標註多媒體文件。
+
+## 倚層標註
+
+新建標註文件後，會看見模板預設的多個層。以下分類介紹層。
+
+### 轉寫文本層
+
+- `word`：詞彙。若待標註音頻僅含有一兩句話，則以語彙爲單位在此層轉寫文本。
+
+- `character`：音節。在已填寫`word`的情況下，可填寫此層，去進行以音節爲單位的精細轉寫。如果對應內容是祗含有一個音節的詞彙，則填寫於`word`層，不填寫於此層。
+
+- `sentence`：語句。若待標註音頻含有多句話，則先以語句爲單位在此層轉寫文本。
+
+- `faulty fixing`：正誤，以詞彙爲單位。語料中可能含有語病。不對轉寫文本直接正誤，但是可以在此層標註正確表達。
+
+- `faulty fixing yp.`：正音，以音節爲單位。語料中可能含有誤讀。不對注音直接正誤，但是可以在此層標註正確讀音。
+
+### 注音層
+
+- `yngping`：榕拼，以詞彙爲單位。如有標註讀音，默認填寫此層。
+
+- `yngping by char.`：榕拼，以音節爲單位。在已填寫`yngping`的情況下，可填寫此層，去進行以音節爲單位的精細標註。
+
+- `gáu-huôi lò̤-mā-cê`：教會羅馬字，以詞彙爲單位。非必須。
+
+### 對譯層
+
+- `mandr. trans. by word`：詞彙華語對譯。
+
+- `mandr. trans. by char.`：音節華語對譯。
+
+- `mandr. trans. by sentence`：語句華語對譯。
+
+### 語言層
+
+- `language`：語言。填寫對應內容的[ISO 639-6代碼](https://zh.wikiversity.org/wiki/ISO_639-6%E4%B8%AD%E6%96%87%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91%E6%AE%8B%E5%AD%98%E6%94%B6%E9%9B%86)。
