@@ -64,8 +64,8 @@
 
 鑒於本庫所收閩東語語料來源之複雜，`sentences.tsv`設有`property`字段，用以判斷語料的性質。設言文性質如下：
 
-- `speak`：口頭
-- `write`：文字
+- `spoken`：口頭
+- `written`：文字
 - `work`：作品
 - `formal`：正式
 - `kunnyomi`：訓讀
