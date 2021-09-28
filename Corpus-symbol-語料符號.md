@@ -77,5 +77,5 @@
 
 版本號 | 備註
 -- | --
-0.1 |  
+[0.1](https://github.com/MindongLab/cdo-corpus/wiki/Corpus-symbol-%E8%AA%9E%E6%96%99%E7%AC%A6%E8%99%9F/9a09438136d8c3962089e99ee403876c2ff35aab) |  
 0.2 | 當前頁面
