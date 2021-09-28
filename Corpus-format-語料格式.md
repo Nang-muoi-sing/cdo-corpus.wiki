@@ -135,4 +135,11 @@
 
 - `language`：語言。填寫對應內容的[ISO 639-6代碼](https://zh.wikiversity.org/wiki/ISO_639-6%E4%B8%AD%E6%96%87%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91%E6%AE%8B%E5%AD%98%E6%94%B6%E9%9B%86)。
 
-本分層標註規範版本爲v0.2。
+## 規範管理
+
+本分層標註規範版本號爲0.2。
+
+版本號 | 備註
+-- | --
+[0.1](https://github.com/MindongLab/cdo-corpus/wiki/Corpus-format-%E8%AA%9E%E6%96%99%E6%A0%BC%E5%BC%8F/ef47f7c4006c7508680ccc4692b598525254a347#%E5%88%86%E5%B1%A4%E6%A8%99%E8%A8%BB) |  
+0.2 | 當前頁面
