@@ -1,3 +1,4 @@
+* [Goal 目標](Goal-目標)
 * [Corpus format 語料格式](Corpus-format-語料格式)
 * [Corpus symbol 語料符號](Corpus-symbol-語料符號)
 * [File naming 命名文件](File-naming-命名文件)
