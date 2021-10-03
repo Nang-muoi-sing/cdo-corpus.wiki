@@ -54,6 +54,15 @@
 
 `cmn`爲漢語官話。該段語料中，說話人嘗試用閩侯話與福州話翻譯官話的「絲瓜」一詞。故此，這段本該完全爲閩東語的語料，摻入了官話。
 
+#### `Iso639-6`
+
+You can view the list of ISO 639-6 from the following website / 閣下可由以下網址查閱ISO 639-6列表:
+- https://zh.wikiversity.org/wiki/ISO_639-6中文维基百科残存收集
+
+- https://en.wikipedia.org/wiki/List_of_ISO_639-6_codes
+
+- https://en.wikipedia.org/wiki/ISO_639-6
+
 ### `legal`
 
 用於標記**對語詞錯誤的修正**。
