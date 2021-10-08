@@ -7,7 +7,6 @@
 ## Annotation 標註
 
 * [Corpus format 語料格式](Corpus-format-語料格式)
-* [Corpus symbol 語料符號](Corpus-symbol-語料符號)
 
 ## Editing 編輯
 
