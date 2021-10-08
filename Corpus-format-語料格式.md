@@ -92,7 +92,7 @@ SPACE | %20 | $20
 由於閩東語世界幾無現成的數位化文本可用（除了閩東語維基項目），故此語料的收集，幾乎依賴手錄。這便不需要考慮自動化的分詞方案，而爲隨手按空格分詞似乎隨之成爲了優解。
 
 ### 語料符號
-組成句子的語詞擁有各自的性質。使用[語料符號](https://github.com/MindongLab/cdo-corpus/wiki/Corpus-symbol-語料符號)標記其性質。
+組成句子的語詞擁有各自的性質。使用[語料符號 v1.0](https://github.com/MindongLab/cdo-corpus/wiki/Corpus-symbol-語料符號/9a09438136d8c3962089e99ee403876c2ff35aab)標記其性質。
 
 語料符號緊跟在分好的詞之後，並與後方其他語詞以分好的空格相隔。
 
