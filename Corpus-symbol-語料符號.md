@@ -56,7 +56,10 @@
 
 #### `Iso639-6`
 
-You can view the list of ISO 639-6 from the following website / 閣下可由以下網址查閱ISO 639-6列表:
+可由以下網址查閱ISO 639-6列表:
+
+You can view the list of ISO 639-6 from the following website:
+
 - https://zh.wikiversity.org/wiki/ISO_639-6中文维基百科残存收集
 
 - https://en.wikipedia.org/wiki/List_of_ISO_639-6_codes
