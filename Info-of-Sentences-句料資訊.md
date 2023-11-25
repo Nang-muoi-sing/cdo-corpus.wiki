@@ -24,8 +24,6 @@
   - `/.../ritual` 儀式。
     - `/.../litany` 連禱。
 
-![语料种类 – 计划程度　Type of data – level of planning](https://github.com/MindongLab/cdo-corpus/assets/30859354/fd7a3676-1342-4755-9042-f23422749403)
-
 參考：Hilário de Sousa. [Corpus construction in Language Documentation](https://hilario.bambooradical.com/downloadables/de-Sousa-2016-10-26-ELDP-Yunnan-Corpus-Construction.pdf). （蘇沙．语言记录中的语料库建立．[互聯網檔案館存檔](https://web.archive.org/web/20231125060703/https://hilario.bambooradical.com/downloadables/de-Sousa-2016-10-26-ELDP-Yunnan-Corpus-Construction.pdf)．）
 
 ## 溝通活動之自然程度
