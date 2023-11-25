@@ -7,6 +7,7 @@
 ## Annotation 標註
 
 * [Corpus format 語料格式](Corpus-format-語料格式)
+* [Info of sentences 句料資訊](Info-of-Sentences-句料資訊)
 
 ## Editing 編輯
 
