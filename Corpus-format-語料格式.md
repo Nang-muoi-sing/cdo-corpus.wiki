@@ -96,9 +96,9 @@ SPACE | %20 | $20
 
 語料符號採取先圓後方復尖的順序。如：
 
-> 攖(放)[eing55]<G=ĕng><D=抾>
+> 攖(放)[eing55]<G=ĕng>
 
-尖括號之間，以表示性質的拉丁字母於 _Dictionary of the Foochow Dialect_（第3版）的順序排列先後。
+尖括號之間，推薦以表示性質的拉丁字母於 _Dictionary of the Foochow Dialect_（第3版）的順序排列先後，不強制。
 
 ### 標點
 原則上使用半形標點符號。
