@@ -166,7 +166,7 @@ SPACE | %20 | $20
 1. `Tag`：標籤；見[`categories_yngdieng.tsv`](https://github.com/MindongLab/cdo-corpus/blob/master/categories_yngdieng.tsv)，使用文檔中的`ThirdCategory`或`SecondCategory`作爲語料標籤；如已有標籤不夠用，[提出issue](https://github.com/MindongLab/cdo-corpus/issues/new)。
 1. `Note`：備註，在單單有句料則不足以明瞭情況之場合，補充說明句料的情感、用途等。
 1. `Property`：言文性質，見前述。
-1. `Path to Original File`：本庫原始文件的路徑；僅適用於[`sentences.tsv`](https://github.com/MindongLab/cdo-corpus/blob/master/sentences.tsv)，因本庫所有文字語料都將以句爲單位存儲一份於`sentences.tsv`，後續之標註與修正都進行於`sentences.tsv`，而原始文件作爲存檔按需編訂。
+1. `Path to Original File`：本庫原始文件的路徑；僅適用於[`sentences.tsv`](https://github.com/MindongLab/cdo-corpus/blob/master/sentences.tsv)，因本庫所有文字語料都將以句爲單位彙總一份於`sentences.tsv`，而後續之標註與修正也應彙總更新至`sentences.tsv`。
 
 # 分層標註
 
