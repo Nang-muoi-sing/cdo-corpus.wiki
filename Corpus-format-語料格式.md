@@ -1,10 +1,9 @@
 # 線性標註
 
-## `.xml`文檔
+## 通則
 
-本庫[純文本語料](https://github.com/MindongLab/cdo-corpus/blob/master/README.md#plaintext-純文本語料)推薦使用`.xml`格式（[.xsd檔案](https://github.com/MindongLab/cdo-corpus/blob/master/plaintext/cdo-plaintext-corpus-document.xsd)、[使用文檔](https://github.com/MindongLab/cdo-corpus/tree/master/plaintext/document)）記錄，這是因爲該格式文檔能夠更靈活地分詞、標註。
+以下規範適用於所有採取線性標註方式的語料。
 
-可以藉助一些開發環境編輯`.xml`文檔，如XMLSpy 2005（[中文教程](http://bbs.xml.org.cn/xmlspy2005/spyentdefaulthomepage.htm)）。
 
 ### 分詞
 
@@ -13,9 +12,10 @@
 分詞不是強制的。
 
 ### 標點
+
 原則上使用半形標點符號。
 
-引號例外。本庫純文本語料收錄於`.xml`文檔，而`"`（半形引號）是該類文檔的製表符。故避免衝突，若需使用引號，請使用《GB/T 15834—2011》下的`“`與`”`。
+引號例外。本庫純文本語料收錄於`.xml`、`.tsv`文檔，而`"`（半形引號）是該類文檔的製表符。故避免衝突，若需使用引號，請使用《GB/T 15834—2011》下的`“`與`”`。
 
 省略號`…`用於成份殘缺處，跟在前一語詞之後。
 
@@ -47,6 +47,10 @@ SPACE | %20 | $20
 `&` | %26 | $26
 `$` | %24 | $24
 
+### 不可辨別成份
+
+有時錄音或手跡裏有字詞無法辨別，則以`？`（全形問號）代之。
+
 ### 漢字寫法不明
 
 有時接到某詞，雖云知音知義，唯不知如何寫作漢字，則以`□`（虛缺號）代之。
@@ -59,7 +63,7 @@ SPACE | %20 | $20
 
 閩東語使用者在讀官話白話文的報章文字時，對其內容的轉述可能又呈現出一種「三及第」的面貌，這種對內容的接收與轉述過程很類似日本人對漢文的「訓讀」。一些用漢字寫就的文本，如古詩、古文、口號等，甚至可能被閩東語使用者憑字直接讀，類似日本人對漢傳佛經的「音讀」。
 
-鑒於本庫所收閩東語語料來源之複雜，`sentences.tsv`設有`property`字段，用以判斷語料的性質。設言文性質如下：
+鑒於本庫所收閩東語語料來源之複雜，本庫的線性標註語料設有`property`字段，用以判斷語料的性質。設言文性質如下：
 
 - `spoken`：口頭
 - `written`：文字
@@ -73,7 +77,16 @@ SPACE | %20 | $20
 1. 語料來自某人自覺的創作，如（即便多麼流暢自然的）作文、翻譯、書信、電子聊天打字等，標`written`；若非，
 1. 語料意圖對所聽到的口頭表達進行忠實的文字紀錄的，標`spoken`。
 
-## `.tsv`文檔
+## 文檔格式
+
+### `.xml`文檔
+
+本庫[純文本語料](https://github.com/MindongLab/cdo-corpus/blob/master/README.md#plaintext-純文本語料)推薦使用`.xml`格式（[.xsd檔案](https://github.com/MindongLab/cdo-corpus/blob/master/plaintext/cdo-plaintext-corpus-document.xsd)、[使用文檔](https://github.com/MindongLab/cdo-corpus/tree/master/plaintext/document)）記錄，這是因爲該格式文檔能夠更靈活地分詞、標註。
+
+可以藉助一些開發環境編輯`.xml`文檔，如XMLSpy 2005（[中文教程](http://bbs.xml.org.cn/xmlspy2005/spyentdefaulthomepage.htm)）。
+
+
+### `.tsv`文檔
 
 本庫有一部分純文本語料，是以`.tsv`格式記錄的。推薦將它們逐步轉換爲`.xml`格式，不強制。
 
@@ -81,7 +94,7 @@ SPACE | %20 | $20
 
 > 絲瓜<Ŋ=cmn> 吓(啊)[a53]. 絲瓜<Ŋ=cmn> 汝(你)[ny33] 是偍(是不是)[sie21-nei55] 告(叫)[goo213], 閩侯[ming21-au242] 伊(他)[i55] 是偍(是不是)[sei21-nei55] 告(叫)[goo213] 𢯽[ceo213]? 吓(啊)[a213]. 福州[huk21-ziu55], 我[nguai33] 福州[huk21-ziu55] 這邊[zi21-mieng55] 告(叫)[goo213] 𢯽[coo213]. 吓(啊)[a213]. 食(喫)[sieh5] 其(的)[li53] 嘻(那個)[ia33] 絲瓜<Ŋ=cmn> 吓(啊)[a53].
 
-可見空格分詞。還能看見詞後有綴各類括號。以下介紹本庫語料的基本格式。
+可見空格分詞。還能看見詞後有綴各類括號。以下介紹本庫`.tsv`語料的基本格式。
 
 ### 分詞
 
