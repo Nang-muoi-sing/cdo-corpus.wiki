@@ -85,6 +85,7 @@ SPACE | %20 | $20
 
 可以藉助一些開發環境編輯`.xml`文檔，如XMLSpy 2005（[中文教程](http://bbs.xml.org.cn/xmlspy2005/spyentdefaulthomepage.htm)）。
 
+`.xml`文檔的規範參見[`plaintext/cdo-plaintext-corpus-document.xsd`](https://github.com/MindongLab/cdo-corpus/blob/master/plaintext/cdo-plaintext-corpus-document.xsd)與[`plaintext/document`](https://github.com/MindongLab/cdo-corpus/tree/master/plaintext/document)。
 
 ### `.tsv`文檔
 
