@@ -91,13 +91,15 @@ SPACE | %20 | $20
 
 本庫有一部分純文本語料，是以`.tsv`格式記錄的。推薦將它們逐步轉換爲`.xml`格式，不強制。
 
+#### 語料格式
+
 先看一段示例語料。
 
 > 絲瓜<Ŋ=cmn> 吓(啊)[a53]. 絲瓜<Ŋ=cmn> 汝(你)[ny33] 是偍(是不是)[sie21-nei55] 告(叫)[goo213], 閩侯[ming21-au242] 伊(他)[i55] 是偍(是不是)[sei21-nei55] 告(叫)[goo213] 𢯽[ceo213]? 吓(啊)[a213]. 福州[huk21-ziu55], 我[nguai33] 福州[huk21-ziu55] 這邊[zi21-mieng55] 告(叫)[goo213] 𢯽[coo213]. 吓(啊)[a213]. 食(喫)[sieh5] 其(的)[li53] 嘻(那個)[ia33] 絲瓜<Ŋ=cmn> 吓(啊)[a53].
 
 可見空格分詞。還能看見詞後有綴各類括號。以下介紹本庫`.tsv`語料的基本格式。
 
-### 分詞
+#### 分詞
 
 分詞同前述，如「生肉柱」（[榕拼](https://yngping.zingzeu.org)：sang²¹-nyk⁵³-tiu²⁴²，長痤瘡）於本庫可能拆爲`生 肉柱`。
 
@@ -105,7 +107,7 @@ SPACE | %20 | $20
 
 由於閩東語世界幾無現成的數位化文本可用（除了閩東語維基項目），故此語料的收集，幾乎依賴手錄。這便不需要考慮自動化的分詞方案，而爲隨手按空格分詞似乎隨之成爲了優解。
 
-### 語料符號
+#### 語料符號
 組成句子的語詞擁有各自的性質。使用[語料符號 v1.0](https://github.com/MindongLab/cdo-corpus/wiki/Corpus-symbol-語料符號/9a09438136d8c3962089e99ee403876c2ff35aab)標記其性質。
 
 語料符號緊跟在分好的詞之後，並與後方其他語詞以分好的空格相隔。
@@ -116,7 +118,7 @@ SPACE | %20 | $20
 
 尖括號之間，推薦以表示性質的拉丁字母於 _Dictionary of the Foochow Dialect_（第3版）的順序排列先後，不強制。
 
-### 標點
+#### 標點
 原則上使用半形標點符號。
 
 引號例外。本庫純文本語料收錄於`.tsv`文檔時，會有`"`（半形引號）作爲該類文檔的製表符。故避免衝突，若需使用引號，請使用《GB/T 15834—2011》下的`“`與`”`。如無必要，儘量避免使用引號。
@@ -129,7 +131,7 @@ SPACE | %20 | $20
 
 避免使用括號。因爲語料標記使用了括號。有時可以考慮用逗號代替括號。
 
-### 不可辨別成份
+#### 不可辨別成份
 
 有時錄音或手跡裏有字詞無法辨別，則以`？`（全形問號）代之。如：
 
@@ -137,7 +139,7 @@ SPACE | %20 | $20
 
 一段連江話語料裏出現了聽起來像普通話「jiàng」的詞。整理語料者無法辨別，就暫以`？`代替。`？`視爲一個語詞，參與分詞，並不像其他標點符號需要有所貼附。
 
-### 漢字寫法不明
+#### 漢字寫法不明
 
 有時接到某詞，雖云知音知義，唯不知如何寫作漢字，則以`□`（虛缺號）代之。如：
 
@@ -145,9 +147,26 @@ SPACE | %20 | $20
 
 現在聰明的整理者明白了此詞的音義，可以作出相對規範的標記了。唯獨漢字寫法不明，故暫以`□`代替。`□`亦視爲一個語詞，參與分詞，不像其他標點符號需要有所貼附。
 
-### 言文性質
+### 欄位
 
-同前述。
+本庫的`.tsv`文檔，包括[`sentences.tsv`](https://github.com/MindongLab/cdo-corpus/blob/master/sentences.tsv)與[`/plaintext`目錄下的`.tsv`文檔](https://github.com/search?q=repo%3AMindongLab%2Fcdo-corpus+path%3A%2F%5Eplaintext%5C%2F%2F+.tsv&type=code)，具備以下欄位：
+
+1. `Mindong`：閩東語漢字的句子，帶有標註，部分有分詞。
+1. `Mandarin Trans.`：句子的普通話翻譯，部分有分詞。
+1. `English Trans.`：句子的英語翻譯。
+1. `Speaker ID`：講話者編號，見[`speakers.csv`](https://github.com/MindongLab/cdo-corpus/blob/master/speakers.csv)。
+1. `ISO 639-6`：語言的ISO代碼。
+1. `Provider`：資料提供者。
+1. `Year`：記錄年份，填入半角阿拉伯數字。
+1. `Month`：記錄月份，填入半角阿拉伯數字，無前置`0`。
+1. `Date`：記錄日期，填入半角阿拉伯數字，無前置`0`。
+1. `HH:MM:SS (UTC+8)`：記錄時間（UTC+8時區），如`01:05:03`。
+1. `Source`：資料來源，格式用中國國家標準GB/T 7714-2015。
+1. `Copyright`：版權信息。
+1. `Tag`：標籤；見[`categories_yngdieng.tsv`](https://github.com/MindongLab/cdo-corpus/blob/master/categories_yngdieng.tsv)，使用文檔中的`ThirdCategory`或`SecondCategory`作爲語料標籤；如已有標籤不夠用，[提出issue](https://github.com/MindongLab/cdo-corpus/issues/new)。
+1. `Note`：備註，在單單有句料則不足以明瞭情況之場合，補充說明句料的情感、用途等。
+1. `Property`：言文性質，見前述。
+1. `Path to Original File`：本庫原始文件的路徑；僅適用於[`sentences.tsv`](https://github.com/MindongLab/cdo-corpus/blob/master/sentences.tsv)，因本庫所有文字語料都將以句爲單位存儲一份於`sentences.tsv`，後續之標註與修正都進行於`sentences.tsv`，而原始文件作爲存檔按需編訂。
 
 # 分層標註
 
