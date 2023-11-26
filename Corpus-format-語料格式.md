@@ -155,7 +155,7 @@ SPACE | %20 | $20
 1. `Mandarin Trans.`：句子的普通話翻譯，部分有分詞。
 1. `English Trans.`：句子的英語翻譯。
 1. `Speaker ID`：講話者編號，見[`speakers.csv`](https://github.com/MindongLab/cdo-corpus/blob/master/speakers.csv)。
-1. `ISO 639-6`：語言的ISO代碼。
+1. `ISO 639-6`：語言的ISO代碼，參見[中文維基學院的列表](https://zh.wikiversity.org/zh-hk/ISO_639-6%E4%B8%AD%E6%96%87%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91%E6%AE%8B%E5%AD%98%E6%94%B6%E9%9B%86)。
 1. `Provider`：資料提供者。
 1. `Year`：記錄年份，填入半角阿拉伯數字。
 1. `Month`：記錄月份，填入半角阿拉伯數字，無前置`0`。
