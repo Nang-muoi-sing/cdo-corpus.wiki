@@ -16,3 +16,4 @@
 ## Archive 歸檔
 
 * [File naming 命名文件](File-naming-命名文件)
+* [Validity check 正確性檢查](Format-validity-check-格式正確性檢查)
