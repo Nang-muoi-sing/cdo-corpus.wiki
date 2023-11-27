@@ -27,5 +27,5 @@
 爲了方便多人協作，本庫使用相對路徑。
 
 您可以參考以下commit，瞭解到如何將絕對路徑改爲相對路徑：
-* [對`.xml`絕對路徑的改正](https://github.com/MindongLab/cdo-corpus/commit/baf2a57de49cd6d613272341ede3e3b4f7f4297b)
+* 對[`.xml`](https://github.com/MindongLab/cdo-corpus/commit/baf2a57de49cd6d613272341ede3e3b4f7f4297b)絕對路徑的改正
 * 對[`.eaf`](https://github.com/MindongLab/cdo-corpus/commit/4ad75ef3889b6d231d086b681f95342ef5145ff2#diff-cab56628dedd11d4b9c64ef781f6f3fc07252a6d8cf90d47425aaf8e96e4f29dL7-R7)、[`.eaf.001`](https://github.com/MindongLab/cdo-corpus/commit/4ad75ef3889b6d231d086b681f95342ef5145ff2#diff-2061d277b3db9c7cfd2ed06f1674d575de8b0c29656a3cbfbb789999a4019869L4-R4)、[`.pfsx`](https://github.com/MindongLab/cdo-corpus/commit/4ad75ef3889b6d231d086b681f95342ef5145ff2#diff-029b46962bc0b2e7f25840d97c6cfaf91890c7592433a7b8a09b1de225adae6aL243-R243)絕對路徑的改正
