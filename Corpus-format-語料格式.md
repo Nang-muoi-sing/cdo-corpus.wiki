@@ -71,6 +71,7 @@ SPACE | %20 | $20
 - `essay`：文章
 - `poem`：詩歌
 - `translated`：翻譯
+- `formal`：正式
 
 判斷流程如下：
 
