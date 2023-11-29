@@ -29,3 +29,11 @@
 您可以參考以下commit，瞭解到如何將絕對路徑改爲相對路徑：
 * 對[`.xml`](https://github.com/MindongLab/cdo-corpus/commit/baf2a57de49cd6d613272341ede3e3b4f7f4297b)絕對路徑的改正
 * 對[`.eaf`](https://github.com/MindongLab/cdo-corpus/commit/4ad75ef3889b6d231d086b681f95342ef5145ff2#diff-cab56628dedd11d4b9c64ef781f6f3fc07252a6d8cf90d47425aaf8e96e4f29dL7-R7)、[`.eaf.001`](https://github.com/MindongLab/cdo-corpus/commit/4ad75ef3889b6d231d086b681f95342ef5145ff2#diff-2061d277b3db9c7cfd2ed06f1674d575de8b0c29656a3cbfbb789999a4019869L4-R4)、[`.pfsx`](https://github.com/MindongLab/cdo-corpus/commit/4ad75ef3889b6d231d086b681f95342ef5145ff2#diff-029b46962bc0b2e7f25840d97c6cfaf91890c7592433a7b8a09b1de225adae6aL243-R243)絕對路徑的改正
+
+如果您使用Altova XMLSpy創建`.xml`文件，可以遵循以下步驟創建以相對路徑引用`.xsd`的文件：
+
+1. 在窗體內選擇「文件」菜單；<br>![image](https://github.com/MindongLab/cdo-corpus/assets/30859354/8de0fa4f-3c23-4851-bf9b-c8b3877bd9a9)
+2. 在展開的菜單中選擇「新建」；<br>![image](https://github.com/MindongLab/cdo-corpus/assets/30859354/ceb86dce-cfca-413b-afe2-389295fb9035)
+3. 選擇要創建的文檔類型爲「XML Document」並確定；<br>![image](https://github.com/MindongLab/cdo-corpus/assets/30859354/16709d6c-6ccc-4b9d-97b1-3ea20baad73e)
+4. 選擇基於schema創建文件；<br>![image](https://github.com/MindongLab/cdo-corpus/assets/30859354/98d4b589-7abd-4e2f-a8e2-8dc2537a83bd)
+5. 找到`.xsd`文件，並選中「使路徑相對於」，然後「確定」。<br>![image](https://github.com/MindongLab/cdo-corpus/assets/30859354/573dbdf9-339d-4b1d-a9c4-111c1d035e95)
